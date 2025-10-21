@@ -1,0 +1,67 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    
+}
+body{
+    height: 100vh;
+    background-color: rgba(38,21,97,255);
+}
+.main{
+    overflow: auto;
+     display: flex;
+}
+
+.list{
+    width: 500px;
+    height: 500px;
+    overflow: auto;
+    background-color: aliceblue;
+    margin: 5rem 0 0 5rem;
+    border-radius: 1rem;
+    
+}
+.list-op{
+    display: flex;
+    align-items: center;
+}
+.list-op img{
+    margin: 1rem;
+}
+h1{
+    margin: 2.5rem 0 2rem 2rem;
+}
+input{
+    margin: 0.2rem 2rem;
+    padding: 1.5rem 4rem 1rem 0.95rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 2rem;
+    background-color: #edeef0;
+}
+.search button{
+    margin: 0;
+    /* font-size: 1.5rem; */
+    border: none;                                          
+    border-radius: 2rem;
+    background-color: #fd5845;
+    color: white;
+    padding: 1.5rem 2rem;
+}
+li button{
+   margin: 0 0 0.5rem 1rem;
+}
+.big-name{
+   margin: 5rem 0 0 8rem;
+   font-size: 50px;
+}
+.build{
+    color: white;
+}
+.todo-item{
+    display: flex;
+    color: white;
+
+}
+#todo{
+    color:#fe5841 ;
+}
